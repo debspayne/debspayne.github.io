@@ -5,19 +5,24 @@
     - {img: course-celeriac, name: "Salt-baked celeriac, pickled celery, celery leaf salad, chive oil", alt: "Celeriac with celery leaves and a pool of green chive oil on a speckled plate", course: true}
     - {img: course-octopus, name: "Octopus, potato purée, pickled fennel, confit tomatoes", alt: "Octopus with fennel and tomatoes on a dark plate streaked with green oil", course: true}
     - {img: scallops, name: "Pan-seared scallops, Mallorcan sobrasada, toasted almonds and honey", alt: "Seared scallops on sobrasada in a scallop shell, topped with flaked almonds and pea shoots"}
-    - {img: tuna-tataki, name: "Tuna tataki", alt: "Seared slices of tuna, pink in the middle, standing on ribbons of cucumber with pickled ginger"}
     - {img: aubergine, name: "Charred aubergine, feta cream, harissa, crispy kale and toasted hazelnuts", alt: "Dark charred aubergine on white feta cream and red harissa, piled with crispy kale and hazelnuts"}
-    - {img: sea-bass-crudo, name: "Sea bass crudo, fennel, tangerine, lemon zest and dill", alt: "Thin slices of raw sea bass with tangerine segments and sprigs of dill on a white plate"}
     - {img: course-sourdough, name: "Sourdough", alt: "Round sourdough loaf with a floury, open crust", course: true}
     - {img: melon-parma, name: "Melon and Parma ham, nasturtiums, pomegranate reduction", alt: "Ring of Parma ham rosettes, melon and nasturtium flowers and leaves on a white plate"}
     - {img: crab-waldorf, name: "Crab and crayfish Waldorf salad", alt: "Tall crab and crayfish salad with grapes and pomegranate, served on deck with blue water behind"}
-    - {img: arancini, name: "Parmesan and saffron arancini, roasted tomato and basil sauce", alt: "Round golden arancini on orange tomato sauce with basil leaves, seen from above"}
+- title: Sushi and raw
+  dishes:
+    - {img: sushi-platter, name: "Sushi platter with salmon, avocado and cucumber", alt: "Dark oval platter of salmon and avocado rice balls, cucumber rolls and avocado rolls with salmon roe", course: true}
+    - {img: sushi-stack, name: "Tuna and salmon sushi stack, avocado, cucumber and salmon roe", alt: "Tall stack of sushi rice, avocado and diced tuna topped with a salmon rose, salmon roe and a viola flower", course: true}
+    - {img: sushi-bowl, name: "Salmon, sushi rice, omelette, shiitake and avocado", alt: "Layers of avocado, salmon, rice and sliced omelette topped with shiitake and wasabi in a pale blue bowl", course: true}
+    - {img: sushi-rolls, name: "Sushi rolls and a stuffed tofu pocket", alt: "Thick sushi rolls and a tofu pocket filled with salmon in a dark wooden bowl", course: true}
+    - {img: poke-bowl, name: "Tuna poke bowl", alt: "Bowl of diced tuna with avocado, red cabbage, broccoli, carrot and pomegranate"}
+    - {img: tuna-tataki, name: "Tuna tataki", alt: "Seared slices of tuna, pink in the middle, standing on ribbons of cucumber with pickled ginger"}
 - title: Mains
   dishes:
     - {img: course-chicken, name: "Sous vide chicken, grilled cabbage with gochujang, labneh, crispy shallots", alt: "Pressed chicken breast beside grilled cabbage with labneh and red sauce on a grey plate", course: true}
+    - {img: filled-pasta, name: "Filled pasta in broth, sage and toasted pine nuts", alt: "Large filled pasta parcel in golden broth with sage leaves, pine nuts and grated cheese", course: true}
     - {img: veal, name: "Veal tenderloin, potato gratin, honey butter heritage carrots, mustard sauce", alt: "Sliced pink veal with roasted carrots, asparagus and gratin on a teak table by the water"}
     - {img: red-snapper-forbidden-rice, name: "Blackened line-caught red snapper, forbidden rice, beetroot and ginger purée, roasted fennel", alt: "Spiced red snapper fillet between roasted fennel and black rice with a deep pink purée"}
-    - {img: poke-bowl, name: "Tuna poke bowl", alt: "Bowl of diced tuna with avocado, red cabbage, broccoli, carrot and pomegranate"}
     - {img: monkfish, name: "Monkfish in Parma ham, mushroom and red wine jus, lemon sabayon, celeriac purée", alt: "Monkfish wrapped in Parma ham on a dark mushroom jus with asparagus and purée"}
     - {img: lamb, name: "Harissa-crumbed rack of lamb, balsamic vegetables", alt: "Crumbed rack of lamb with roasted vine tomatoes and courgette"}
     - {img: sticky-salmon, name: "Sticky salmon salad", alt: "Glazed salmon fillet topped with crispy kale on a chopped salad with pomegranate and beans"}
