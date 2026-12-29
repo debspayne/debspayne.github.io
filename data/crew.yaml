@@ -1,0 +1,7 @@
+- {day: Monday, theme: Greek mezze, dishes: ["Mediterranean roast chicken tray bake", "Grilled white fish with a herb crust", "Lentil and roasted vegetable salad"]}
+- {day: Tuesday, theme: Thai curries, dishes: ["Thai green chicken curry", "Lime and ginger baked white fish", "Coconut chickpea curry"]}
+- {day: Wednesday, theme: Kofta and falafel, dishes: ["Turkey kofta with flatbreads", "Chermoula baked white fish", "Falafel and hummus bowls"]}
+- {day: Thursday, theme: Caribbean jerk, dishes: ["Jerk chicken with rice and peas", "Citrus baked fish", "Coconut chickpea curry"]}
+- {day: Friday, theme: Italian, dishes: ["Turkey and spinach meatballs", "Lemon herb baked cod", "Tomato and basil pasta"]}
+- {day: Saturday, theme: Spanish, dishes: ["Paprika chicken and potatoes", "Mediterranean tuna pasta salad", "Spanish tortilla with salad"]}
+- {day: Sunday, theme: Rice bowls, dishes: ["Pork carnitas rice bowls", "Prawn and vegetable noodle stir-fry", "Mushroom and tofu stir-fry"]}

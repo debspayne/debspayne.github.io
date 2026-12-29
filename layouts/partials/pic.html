@@ -1,0 +1,8 @@
+{{- $src := resources.Get (printf "img/%s.jpg" .img) -}}
+{{- $widths := .widths | default (slice 360 640 960) -}}
+{{- $set := slice -}}
+{{- range $widths -}}{{- if lt . $src.Width -}}{{- $r := $src.Resize (printf "%dx webp q80" .) -}}{{- $set = $set | append (printf "%s %dw" $r.RelPermalink .) -}}{{- end -}}{{- end -}}
+{{- if le $src.Width (index $widths (sub (len $widths) 1)) -}}{{- $r := $src.Resize (printf "%dx webp q82" $src.Width) -}}{{- $set = $set | append (printf "%s %dw" $r.RelPermalink $src.Width) -}}{{- end -}}
+{{- $fw := 640 -}}{{- if lt $src.Width 640 -}}{{- $fw = $src.Width -}}{{- end -}}
+{{- $fb := $src.Resize (printf "%dx jpg q80" $fw) -}}
+<img src="{{ $fb.RelPermalink }}" srcset="{{ delimit $set ", " }}" sizes="{{ .sizes }}" width="{{ $src.Width }}" height="{{ $src.Height }}" alt="{{ .alt }}"{{ if .eager }} fetchpriority="high"{{ else }} loading="lazy" decoding="async"{{ end }}>

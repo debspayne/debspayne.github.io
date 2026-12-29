@@ -1,0 +1,2 @@
+User-agent: *
+{{ if .Site.Params.draft }}Disallow: /{{ else }}Allow: /{{ end }}

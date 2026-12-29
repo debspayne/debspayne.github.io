@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en-GB">
+{{ partial "head.html" . }}
+<body class="hobby">
+<nav class="bar" aria-label="Main"><a href="{{ .Site.Home.RelPermalink }}" class="back">← Debs Payne, yacht chef</a></nav>
+<main class="macrame">
+  <svg class="cord" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke-linecap="round">{{ $p := "M-20 120C120 40 220 40 300 110S470 210 520 130 440 30 400 110 520 210 640 120 760 30 800 90 740 200 690 130 780 30 900 100 1080 170 1220 90" }}<path pathLength="1" d="{{ $p }}" stroke="#8d7a52" stroke-width="17"/><path pathLength="1" d="{{ $p }}" stroke="#e2d3ae" stroke-width="13"/></g></svg>
+  <div class="wide">
+    <h1>Macramé</h1>
+    <p class="lead">My hobby when I'm off the boat. I make wall hangings, plant hangers, straps and dresses out of rope, and post them as Carrick Macramé, named after where I'm from in Cornwall. I also take commissions and have run workshops in Palma.</p>
+    <div class="makes">
+    {{ range .Site.Data.makes }}<figure>{{ partial "pic.html" (dict "img" .img "alt" .alt "sizes" "(min-width: 900px) 32vw, 47vw") }}<figcaption>{{ .name }}</figcaption></figure>
+    {{ end }}</div>
+    <p><a class="btn" href="{{ .Site.Params.macrame }}">See more on Instagram</a></p>
+  </div>
+</main>
+</body>
+</html>

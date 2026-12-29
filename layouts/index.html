@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en-GB">
+{{ partial "head.html" . }}<body>
+<script>document.documentElement.classList.add("js")</script>
+<a class="skip" href="#food">Skip to the food</a>
+{{ partial "palms.html" . }}<nav class="bar" aria-label="Main"><a href="#top" class="home">Debs Payne</a><div><a href="#food">Food</a><a href="#menu">Menus</a><a href="#sea">At sea</a><a href="#references">References</a><a href="#contact">Contact</a></div></nav>
+<header class="hero" id="top" style="--n:{{ len .Site.Data.table }}">
+  <div class="stage">
+    <div class="grove" aria-hidden="true"><svg class="p1" viewBox="-240 -230 480 1230"><use href="#palm" x="-240" y="-230" width="480" height="1230"/></svg><svg class="p2" viewBox="-240 -230 480 1230"><use href="#palm" x="-240" y="-230" width="480" height="1230"/></svg><svg class="p3" viewBox="-240 -230 480 1230"><use href="#palm" x="-240" y="-230" width="480" height="1230"/></svg><svg class="p4" viewBox="-240 -230 480 1230"><use href="#palm" x="-240" y="-230" width="480" height="1230"/></svg></div>
+    <div class="hero-text">
+      <h1>Debs Payne</h1>
+      <p>Yacht chef. Fresh, colourful food, made from scratch.</p>
+    </div>
+    <div class="fan">
+    {{ range $i, $d := .Site.Data.table }}<button class="plate{{ if eq $i 0 }} on{{ end }}" data-tint="{{ .tint }}" data-name="{{ .name }}" aria-label="Show {{ .name }}">{{ partial "pic.html" (dict "img" .img "alt" .alt "sizes" "(min-width: 800px) 38vw, 78vw" "eager" true) }}</button>
+    {{ end }}</div>
+    <p class="dish" aria-live="polite">{{ (index .Site.Data.table 0).name }}</p>
+  </div>
+</header>
+
+<main>
+<section class="about wrap" id="about">
+  {{ partial "pic.html" (dict "img" "debs" "widths" (slice 300 454) "sizes" "(min-width: 800px) 300px, 60vw" "alt" "Debs smiling in a green shirt, with sailing boats at anchor behind her") }}
+  <div>
+    <h2>Experienced yacht chef</h2>
+    <p class="fancy">10+&nbsp;years in professional kitchens and 10+&nbsp;years at sea.</p>
+    <p>I have worked on sail and motor yachts from 15 to 80 metres, across the Mediterranean, the Caribbean and the Atlantic. I'm equally at home as sole chef on a small charter yacht or as sous or crew chef on a larger vessel.</p>
+    <p>I cook fresh, colourful food built on whole ingredients rather than processed ones, with a particular love of Asian and Mediterranean flavours, and I adapt easily to dietary requirements.</p>
+    <p>I'm from Cornwall and based in Palma de Mallorca.</p>
+  </div>
+</section>
+
+<section class="reference">
+  <figure class="wrap">
+    <blockquote>“Deb showed an exceptional work ethic. She worked tirelessly to satisfy her own lofty standards, which exceeded expectations from myself and guests alike.”</blockquote>
+    <figcaption>Captain, S/Y SeaQuell. Three weeks of guests with same-day turnarounds, September 2026.</figcaption>
+  </figure>
+</section>
+
+<section id="food" class="wide">
+  <h2>Food</h2>
+  {{ range .Site.Data.food }}<div class="serving" id="{{ .title | urlize }}">
+    <div class="serving-title"><h3>{{ .title }}</h3><p class="jump">{{ $here := .title }}{{ range $.Site.Data.food }}{{ if ne .title $here }}<a href="#{{ .title | urlize }}">{{ .title }}</a>{{ end }}{{ end }}</p></div>
+    <div class="plates">
+    {{ range .dishes }}<figure><button aria-label="Open photo: {{ .name }}">{{ partial "pic.html" (dict "img" .img "alt" .alt "widths" (slice 360 640 1080) "sizes" "(min-width: 900px) 26vw, 47vw") }}</button><figcaption>{{ .name }}{{ if .course }} <small>From the Galley Gang superyacht course, 2026</small>{{ end }}</figcaption></figure>
+    {{ end }}</div>
+  </div>
+  {{ end }}</section>
+
+<section id="menu" class="menu">
+  <div class="wide">
+    <h2>Menus</h2>
+    <div class="tabs who" role="tablist" aria-label="Menus for">
+      <button role="tab" id="t-guests" aria-controls="guests" aria-selected="true">For guests</button><button role="tab" id="t-crew" aria-controls="crew" aria-selected="false" tabindex="-1">For crew</button>
+    </div>
+    <div id="guests" role="tabpanel" aria-labelledby="t-guests">
+      <p class="lead">A sample week. Breakfast always comes with a fresh continental spread and sourdough, and there is always ice cream, fruit or a cheeseboard instead of dessert.</p>
+      <div class="tabs days" role="tablist" aria-label="Day">
+      {{ range .Site.Data.menu }}<button role="tab" id="t{{ .day }}" aria-controls="d{{ .day }}" aria-selected="{{ if eq .day 1 }}true{{ else }}false{{ end }}"{{ if ne .day 1 }} tabindex="-1"{{ end }}>Day {{ .day }}</button>
+      {{ end }}</div>
+      {{ range .Site.Data.menu }}<div class="day" role="tabpanel" id="d{{ .day }}" aria-labelledby="t{{ .day }}" tabindex="0">
+        {{ range .meals }}<div><h3>{{ .meal }}</h3>{{ range .dishes }}<p>{{ . }}</p>{{ end }}</div>{{ end }}
+      </div>
+      {{ end }}
+    </div>
+    <div id="crew" role="tabpanel" aria-labelledby="t-crew">
+      <p class="lead">A week of dinners from my eight-week crew plan. Every lunch and dinner has a meat, a fish and a vegetarian option with shared sides, adjusted for each person's diet. Prep lists and provisioning come from the same plan.</p>
+      <div class="crew">
+      {{ range .Site.Data.crew }}<div><p class="fancy">{{ .day }}</p><h3>{{ .theme }}</h3>{{ range .dishes }}<p>{{ . }}</p>{{ end }}</div>
+      {{ end }}</div>
+    </div>
+  </div>
+</section>
+
+<div class="bay">{{ partial "palma.html" . }}</div>
+<section id="sea" class="wide sea">
+  <div class="sea-intro">
+    <h2>At sea</h2>
+    <p>Charter and owner menus, crew cooking, island provisioning in the Caribbean, ocean-crossing prep, inventories and budgeting. I have also stood solo watches under sail and cooked on ocean deliveries.</p>
+    {{ partial "pic.html" (dict "img" "porthole" "alt" "Sunset over calm water, seen through a round porthole" "sizes" "(min-width: 900px) 30vw, 92vw") }}
+    <h3>Before yachts</h3>
+    <p>Commis chef up to working the pass at Gylly Beach Café (2007 to 2015), sole chef at Samantha's Kitchen (2010 to 2011), and four ski seasons cooking in chalets for up to 20 guests.</p>
+    <h3>Training</h3>
+    <ul>
+      <li>The Galley Gang superyacht culinary course</li>
+      <li>NVQ Level 2 Professional Cookery</li>
+      <li>Food Hygiene Level 3</li>
+      <li>STCW Basic Safety Training</li>
+      <li>ENG1 seafarer medical</li>
+      <li>RYA Day Skipper</li>
+    </ul>
+  </div>
+  <div>
+  <p class="fancy hint">Open a yacht for the details.</p>
+  <div class="log">
+  {{ range $i, $y := .Site.Data.sea }}<details name="yacht"{{ if eq $i 0 }} open{{ end }}><summary><span>{{ .name }}</span><small>{{ .when }}</small></summary><p>{{ .role }}, {{ .boat }}, {{ .where }}. {{ .note }}.</p></details>
+  {{ end }}</div>
+  </div>
+</section>
+
+<section id="references" class="wide">
+  <h2>References</h2>
+  <div class="letters">
+  {{ range .Site.Data.references }}<figure><blockquote>“{{ .quote }}”</blockquote><figcaption>{{ .by }}, {{ .yacht }}{{ with .when }}, {{ . }}{{ end }}</figcaption></figure>
+  {{ end }}</div>
+</section>
+
+</main>
+
+<footer id="contact" class="contact">
+  <div class="grove" aria-hidden="true"><svg class="p1" viewBox="-240 -230 480 1230"><use href="#palm" x="-240" y="-230" width="480" height="1230"/></svg><svg class="p2" viewBox="-240 -230 480 1230"><use href="#palm" x="-240" y="-230" width="480" height="1230"/></svg><svg class="p3" viewBox="-240 -230 480 1230"><use href="#palm" x="-240" y="-230" width="480" height="1230"/></svg><svg class="p4" viewBox="-240 -230 480 1230"><use href="#palm" x="-240" y="-230" width="480" height="1230"/></svg></div>
+  <h2>Get in touch</h2>
+  <p>I'm open to chef work, at sea and ashore.</p>
+  {{ if .Site.Params.email }}<p><a class="btn" href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></p>
+  {{ else if .Site.Params.draft }}<p class="gap">Email address goes here (Debs to choose)</p>{{ end }}
+  <p><a class="btn" href="{{ .Site.Params.instagram }}">Instagram</a> <a class="btn" href="{{ .Site.Params.linkedin }}">LinkedIn</a></p>
+  <p class="small">CV and full references on request.</p>
+  <p class="small aside">Off duty, I make <a href="{{ "macrame/" | relURL }}">macramé</a>.</p>
+  <p class="credit">Site by <a href="{{ .Site.Params.designer }}">Mirel</a></p>
+</footer>
+
+<dialog class="viewer" aria-label="Photo viewer"><button class="close" aria-label="Close">×</button><button class="prev" aria-label="Previous photo">←</button><figure><img alt=""><figcaption></figcaption></figure><button class="next" aria-label="Next photo">→</button></dialog>
+{{ $js := resources.Get "js/main.js" | minify | fingerprint }}<script src="{{ $js.RelPermalink }}" defer></script>
+</body>
+</html>

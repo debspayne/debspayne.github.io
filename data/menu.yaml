@@ -1,0 +1,35 @@
+- day: 1
+  meals:
+    - {meal: On arrival, dishes: ["Champagne or cocktails and Spanish tapas"]}
+    - {meal: Lunch, dishes: ["Salt-cured and charred mackerel fillet with ratatouille, crispy polenta and chive oil"]}
+    - {meal: Dinner, dishes: ["Beef carpaccio with capers, pine nuts, parmesan shavings, rocket and horseradish", "Cucumber, lime and mint granita with a spicy sprinkle", "Grilled local lobster tail with a garlicky herb butter on a sweet pea and asparagus risotto, and chargrilled pineapple", "Boozy poached pear with spiced syrup and whipped yoghurt"]}
+- day: 2
+  meals:
+    - {meal: Breakfast, dishes: ["Supercharged overnight oats", "Hot butter croissants"]}
+    - {meal: Lunch, dishes: ["Thai soy-soaked salmon, quinoa rainbow salad on a cool lime, avocado and yoghurt emulsion"]}
+    - {meal: Dinner, dishes: ["Goat's cheese rolled in pistachio crumb, roasted balsamic figs, red onion marmalade, prosciutto and rocket leaves", "Gazpacho with pickle garnish", "Sous vide fillet mignon, fondant potato with mushroom demi-glace and griddled balsamic vegetables", "Baked lemon curd tartelette with flambéed meringue and raspberry coulis"]}
+- day: 3
+  meals:
+    - {meal: Breakfast, dishes: ["Peanut butter, banana and chia smoothies", "Baked shakshuka and crispy bacon"]}
+    - {meal: Lunch, dishes: ["Griddled peach and chicken with crispy shredded halloumi, pomegranate and panzanella salad"]}
+    - {meal: Dinner, dishes: ["Almond and white asparagus gazpacho", "Melon sphere pickled with yuzu, ginger and Sichuan pepper", "Grilled halibut with a herb and gruyère crust, garden pea and potato quenelle, herb oil, capers and cherry tomato salsa", "Chilli chocolate fondant dripping with salted caramel, and vanilla ice cream"]}
+- day: 4
+  meals:
+    - {meal: Breakfast, dishes: ["Green extreme detox juice and ginger shot", "Omelette"]}
+    - {meal: Lunch, dishes: ["Zesty haddock and salmon fishcakes loaded with herbs, hollandaise and a pickle slaw salad"]}
+    - {meal: Dinner, dishes: ["Mushroom tom kha gai soup, dressed with chilli and coriander", "Crisp green apple compressed in a lemongrass and basil infusion", "Chicken and sage mousse ballotine, steamed cabbage with gochujang and cumin labneh", "Rosehip and rhubarb jelly with lime-infused whipped cream and toasted almond flakes"]}
+- day: 5
+  meals:
+    - {meal: Breakfast, dishes: ["Blueberry and raspberry muffins", "Mushrooms and tomatoes with perfect scrambled eggs"]}
+    - {meal: Lunch, dishes: ["Tuna coated in crushed black pepper and sesame seeds, gently seared, with Niçoise salad"]}
+    - {meal: Dinner, dishes: ["Pickled beetroot carpaccio, blue cheese, grapes and toasted walnuts", "Fresh watermelon and mint shots", "Blushing rack of lamb in Moroccan herbs and spices, tabbouleh, crispy courgette and raita", "Cinnamon biscuit-based citrus cheesecake with passion fruit curd"]}
+- day: 6
+  meals:
+    - {meal: Breakfast, dishes: ["Buckwheat and chia seed pudding with honey oats", "Sourdough crumpets with cheese and pickle"]}
+    - {meal: Lunch, dishes: ["Sweet potato and chickpea falafels, Thai slaw and sides of beetroot and cumin hummus, tzatziki and salsa"]}
+    - {meal: Dinner, dishes: ["Crab salad with lemon and pepper mayonnaise and finely diced grape, cucumber and apple", "Orange and rosemary granita", "Sous vide turbot wrapped in Parma ham, celeriac purée, broccolini with toasted almonds and a shallot lemon butter", "Tiramisu"]}
+- day: 7
+  meals:
+    - {meal: Breakfast, dishes: ["Papaya with tahini, honey and poppy seeds", "Pancakes with banana, bacon and golden syrup"]}
+    - {meal: Lunch, dishes: ["Slow-cooked bavette steak with chimichurri, sweet potato salad with charred corn"]}
+    - {meal: Dinner, dishes: ["Peruvian ceviche with passion fruit, coriander, puffed corn kernels and leche de tigre", "Lychee marinated in ginger liquor", "Sushi night: hot crispy tuna roll, tofu pockets with salmon and edamame", "Eton mess"]}

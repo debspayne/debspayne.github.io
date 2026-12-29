@@ -1,0 +1,30 @@
+- title: Starters
+  dishes:
+    - {img: course-sea-bass, name: "Cured sea bass, burnt lemon gel, green curry emulsion, tiger's milk", alt: "Cured sea bass curled into a ring with dill and micro herbs on a dark plate", course: true}
+    - {img: course-venison, name: "Venison tartare, pickled enoki, egg yolk gel, chive emulsion", alt: "Mound of venison tartare with pickled mushrooms, a pastry crisp and red-veined leaves", course: true}
+    - {img: course-celeriac, name: "Salt-baked celeriac, pickled celery, celery leaf salad, chive oil", alt: "Celeriac with celery leaves and a pool of green chive oil on a speckled plate", course: true}
+    - {img: course-octopus, name: "Octopus, potato purée, pickled fennel, confit tomatoes", alt: "Octopus with fennel and tomatoes on a dark plate streaked with green oil", course: true}
+    - {img: scallops, name: "Pan-seared scallops, Mallorcan sobrasada, toasted almonds and honey", alt: "Seared scallops on sobrasada in a scallop shell, topped with flaked almonds and pea shoots"}
+    - {img: tuna-tataki, name: "Tuna tataki", alt: "Seared slices of tuna, pink in the middle, standing on ribbons of cucumber with pickled ginger"}
+    - {img: aubergine, name: "Charred aubergine, feta cream, harissa, crispy kale and toasted hazelnuts", alt: "Dark charred aubergine on white feta cream and red harissa, piled with crispy kale and hazelnuts"}
+    - {img: sea-bass-crudo, name: "Sea bass crudo, fennel, tangerine, lemon zest and dill", alt: "Thin slices of raw sea bass with tangerine segments and sprigs of dill on a white plate"}
+    - {img: course-sourdough, name: "Sourdough", alt: "Round sourdough loaf with a floury, open crust", course: true}
+    - {img: melon-parma, name: "Melon and Parma ham, nasturtiums, pomegranate reduction", alt: "Ring of Parma ham rosettes, melon and nasturtium flowers and leaves on a white plate"}
+    - {img: crab-waldorf, name: "Crab and crayfish Waldorf salad", alt: "Tall crab and crayfish salad with grapes and pomegranate, served on deck with blue water behind"}
+    - {img: arancini, name: "Parmesan and saffron arancini, roasted tomato and basil sauce", alt: "Round golden arancini on orange tomato sauce with basil leaves, seen from above"}
+- title: Mains
+  dishes:
+    - {img: course-chicken, name: "Sous vide chicken, grilled cabbage with gochujang, labneh, crispy shallots", alt: "Pressed chicken breast beside grilled cabbage with labneh and red sauce on a grey plate", course: true}
+    - {img: veal, name: "Veal tenderloin, potato gratin, honey butter heritage carrots, mustard sauce", alt: "Sliced pink veal with roasted carrots, asparagus and gratin on a teak table by the water"}
+    - {img: red-snapper-forbidden-rice, name: "Blackened line-caught red snapper, forbidden rice, beetroot and ginger purée, roasted fennel", alt: "Spiced red snapper fillet between roasted fennel and black rice with a deep pink purée"}
+    - {img: poke-bowl, name: "Tuna poke bowl", alt: "Bowl of diced tuna with avocado, red cabbage, broccoli, carrot and pomegranate"}
+    - {img: monkfish, name: "Monkfish in Parma ham, mushroom and red wine jus, lemon sabayon, celeriac purée", alt: "Monkfish wrapped in Parma ham on a dark mushroom jus with asparagus and purée"}
+    - {img: lamb, name: "Harissa-crumbed rack of lamb, balsamic vegetables", alt: "Crumbed rack of lamb with roasted vine tomatoes and courgette"}
+    - {img: sticky-salmon, name: "Sticky salmon salad", alt: "Glazed salmon fillet topped with crispy kale on a chopped salad with pomegranate and beans"}
+    - {img: falafel, name: "Sweet potato falafels, beetroot and cumin hummus, raita, papaya slaw", alt: "Sharing table with falafels on a board, bright pink beetroot hummus, raita and a bowl of slaw"}
+    - {img: brisket, name: "24-hour brisket, coriander chimichurri, quinoa and roasted vegetables", alt: "Sliced brisket with green chimichurri beside a round of quinoa and roasted peppers"}
+- title: Desserts
+  dishes:
+    - {img: course-dessert, name: "Sponge, pistachio brittle, honeycomb, chocolate ganache, raspberry gel", alt: "Crescent of sponge, honeycomb and chocolate soil on a pale plate, seen from above", course: true}
+    - {img: cheesecakes, name: "Blueberry spirulina cheesecake", alt: "Two small layered cheesecakes, one blue and one berry red, on a white plate with the sun setting over the sea behind"}
+    - {img: chocolate-fondant, name: "Lava chocolate fondant pot, raspberry macaron and berries", alt: "Glass pot of chocolate fondant topped with a pink macaron, strawberries and a physalis"}

@@ -1,0 +1,19 @@
+baseURL = "https://debspayne.github.io/"
+languageCode = "en-gb"
+title = "Debs Payne, yacht chef"
+disableKinds = ["taxonomy", "term", "RSS"]
+enableRobotsTXT = true
+
+[params]
+  description = "Debs Payne is a yacht chef from Cornwall, based in Palma de Mallorca. Photos of her food, sample menus for guests and crew, and her time at sea."
+  instagram = "https://www.instagram.com/debsfeeds/"
+  designer = "https://mymirelhub.github.io/"
+  linkedin = "https://www.linkedin.com/in/debs-payne-8159b678/"
+  macrame = "https://www.instagram.com/carrickmacrame/"
+  # Public contact address. Leave empty to show only Instagram and LinkedIn.
+  email = ""
+  # true hides the site from search engines and shows a gap for the email.
+  draft = false
+
+[imaging]
+  resampleFilter = "Lanczos"

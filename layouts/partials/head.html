@@ -1,0 +1,15 @@
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{ $title := cond .IsHome .Site.Title .Title }}{{ $desc := cond .IsHome .Site.Params.description .Description }}{{ $pic := cond .IsHome "img/poke-bowl.jpg" "img/macrame-wall-hanging.jpg" }}<title>{{ $title }}</title>
+<meta name="description" content="{{ $desc }}">
+{{ if .Site.Params.draft }}<meta name="robots" content="noindex, nofollow">{{ end }}
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:image" content="{{ ((resources.Get $pic).Resize "1200x jpg q82").Permalink }}">
+<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+<link rel="preload" href="{{ "fonts/young-serif.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+{{ $css := resources.Get "css/main.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+</head>
+
