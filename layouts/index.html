@@ -111,8 +111,7 @@
   <div class="grove" aria-hidden="true"><svg class="p1" viewBox="-240 -230 480 1230"><use href="#palm" x="-240" y="-230" width="480" height="1230"/></svg><svg class="p2" viewBox="-240 -230 480 1230"><use href="#palm" x="-240" y="-230" width="480" height="1230"/></svg><svg class="p3" viewBox="-240 -230 480 1230"><use href="#palm" x="-240" y="-230" width="480" height="1230"/></svg><svg class="p4" viewBox="-240 -230 480 1230"><use href="#palm" x="-240" y="-230" width="480" height="1230"/></svg></div>
   <h2>Get in touch</h2>
   <p>I'm open to chef work, at sea and ashore.</p>
-  {{ if .Site.Params.email }}<p><a class="btn" href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a></p>
-  {{ else if .Site.Params.draft }}<p class="gap">Email address goes here (Debs to choose)</p>{{ end }}
+  <p class="direct"><a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a><a href="tel:{{ replace .Site.Params.phone " " "" }}">{{ .Site.Params.phone }}</a></p>
   <p><a class="btn" href="{{ .Site.Params.instagram }}">Instagram</a> <a class="btn" href="{{ .Site.Params.linkedin }}">LinkedIn</a></p>
   <p class="small">CV and full references on request.</p>
   <p class="small aside">Off duty, I make <a href="{{ "macrame/" | relURL }}">macramé</a>.</p>

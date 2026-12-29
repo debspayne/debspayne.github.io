@@ -169,3 +169,5 @@ details p{padding:0 .6rem .9rem;margin:0;max-width:40rem}
 .letters figcaption{padding-top:.7rem;color:var(--soft)}
 @media(max-width:640px){.bar a{padding-inline:.5rem;font-size:.9rem}}
 .contact .credit{font-size:.85rem;color:var(--soft);margin:2.5rem 0 0}.credit a{color:inherit}
+.direct{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 2.2rem;margin-block:1.4rem 1.6rem;font:400 clamp(1.1rem,2vw,1.45rem)/1.4 "Young Serif",serif}
+.direct a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.25em;padding-block:.2rem}
